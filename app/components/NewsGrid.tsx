@@ -58,8 +58,7 @@ export default function NewsGrid({ articles, initialLean = 'all' }: NewsGridProp
                 ? 'text-white'
                 : 'bg-white text-[#1a2744] hover:bg-gray-50'
             }`}
-            style={activeTab === tab.value ? { backgroundColor: '#C8860A' } : {}}
-            style={{ fontFamily: "'Inter', sans-serif" }}
+            style={activeTab === tab.value ? { backgroundColor: '#C8860A', fontFamily: "'Inter', sans-serif" } : { fontFamily: "'Inter', sans-serif" }}
           >
             {tab.label}
           </button>
