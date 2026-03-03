@@ -6,7 +6,7 @@ import HeterodoxLogo from './HeterodoxLogo';
 export default function SubscribeBanner() {
   return (
     <section className="max-w-7xl mx-auto px-4 py-6">
-      <div className="border-2 border-[#C8860A] flex flex-col sm:flex-row items-center justify-between gap-4 px-6 py-4 bg-[#FFFBF3]">
+      <div className="border-2 border-[#C8192A] flex flex-col sm:flex-row items-center justify-between gap-4 px-6 py-4 bg-[#FFFBF3]">
         <HeterodoxLogo />
         <div className="text-center sm:text-left flex-1 px-4">
           <p
@@ -22,9 +22,9 @@ export default function SubscribeBanner() {
         <a
           href="#"
           className="flex-shrink-0 text-white text-[11px] font-black px-6 py-3 uppercase tracking-[0.15em] transition-colors"
-          style={{ backgroundColor: '#C8860A', fontFamily: "'Inter', sans-serif" }}
-          onMouseEnter={(e) => ((e.currentTarget as HTMLAnchorElement).style.backgroundColor = '#A36A06')}
-          onMouseLeave={(e) => ((e.currentTarget as HTMLAnchorElement).style.backgroundColor = '#C8860A')}
+          style={{ backgroundColor: '#C8192A', fontFamily: "'Inter', sans-serif" }}
+          onMouseEnter={(e) => ((e.currentTarget as HTMLAnchorElement).style.backgroundColor = '#A01020')}
+          onMouseLeave={(e) => ((e.currentTarget as HTMLAnchorElement).style.backgroundColor = '#C8192A')}
         >
           Subscribe Free
         </a>

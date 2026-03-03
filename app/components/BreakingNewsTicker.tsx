@@ -14,10 +14,10 @@ export default function BreakingNewsTicker({ articles }: BreakingNewsTickerProps
   const doubled = [...items, ...items];
 
   return (
-    <div className="border-y border-[#C8860A]/25 bg-white">
+    <div className="border-y border-[#C8192A]/25 bg-white">
       <div className="max-w-7xl mx-auto flex items-stretch">
         {/* LIVE badge */}
-        <div className="flex-shrink-0 flex items-center gap-2 px-4 py-2" style={{ backgroundColor: '#C8860A' }}>
+        <div className="flex-shrink-0 flex items-center gap-2 px-4 py-2" style={{ backgroundColor: '#C8192A' }}>
           <span className="inline-block w-1.5 h-1.5 rounded-full bg-white animate-pulse" />
           <span
             className="text-white text-[10px] font-bold uppercase tracking-[0.2em] whitespace-nowrap"
@@ -28,7 +28,7 @@ export default function BreakingNewsTicker({ articles }: BreakingNewsTickerProps
         </div>
 
         {/* Divider */}
-        <div className="w-px bg-[#C8860A]/30 flex-shrink-0" />
+        <div className="w-px bg-[#C8192A]/30 flex-shrink-0" />
 
         {/* Scrolling track */}
         <div className="flex-1 overflow-hidden relative py-2">
@@ -39,12 +39,12 @@ export default function BreakingNewsTicker({ articles }: BreakingNewsTickerProps
                   href={article.url}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="text-[13px] text-[#222222] hover:text-[#C8860A] transition-colors cursor-pointer px-3 whitespace-nowrap"
+                  className="text-[13px] text-[#222222] hover:text-[#C8192A] transition-colors cursor-pointer px-3 whitespace-nowrap"
                   style={{ fontFamily: "'Inter', sans-serif", fontWeight: 500 }}
                 >
                   {article.title}
                 </a>
-                <span className="mx-2 text-[#C8860A]/50 text-xs select-none">◆</span>
+                <span className="mx-2 text-[#C8192A]/50 text-xs select-none">◆</span>
               </span>
             ))}
           </div>

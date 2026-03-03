@@ -9,10 +9,10 @@ interface CategoryGridLayoutProps {
 export default function CategoryGridLayout({ articlesByCategory }: CategoryGridLayoutProps) {
   // Deduplicate sections — news appears twice but slice differently
   const sectionsUnique = [
-    { key: 'News',          label: 'Breaking News',  color: '#C8860A', max: 5, start: 0 },
+    { key: 'News',          label: 'Breaking News',  color: '#C8192A', max: 5, start: 0 },
     { key: 'Politics',      label: 'Politics',       color: '#1a2744', max: 5, start: 0 },
-    { key: 'News',          label: 'News',           color: '#C8860A', max: 5, start: 5 },
-    { key: 'Entertainment', label: 'Entertainment',  color: '#C8860A', max: 5, start: 0 },
+    { key: 'News',          label: 'News',           color: '#C8192A', max: 5, start: 5 },
+    { key: 'Entertainment', label: 'Entertainment',  color: '#C8192A', max: 5, start: 0 },
     { key: 'Business',      label: 'Business',       color: '#1a2744', max: 5, start: 0 },
     { key: 'Technology',    label: 'Technology',     color: '#1a2744', max: 5, start: 0 },
   ];

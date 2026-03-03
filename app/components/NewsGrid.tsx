@@ -45,7 +45,7 @@ export default function NewsGrid({ articles, initialLean = 'all' }: NewsGridProp
   return (
     <section className="max-w-7xl mx-auto px-4 py-8">
       {/* Category Tabs */}
-      <div className="flex items-center gap-0 border-b-2 border-[#C8860A] mb-6">
+      <div className="flex items-center gap-0 border-b-2 border-[#C8192A] mb-6">
         {TABS.map((tab) => (
           <button
             key={tab.value}
@@ -58,7 +58,7 @@ export default function NewsGrid({ articles, initialLean = 'all' }: NewsGridProp
                 ? 'text-white'
                 : 'bg-white text-[#1a2744] hover:bg-gray-50'
             }`}
-            style={activeTab === tab.value ? { backgroundColor: '#C8860A', fontFamily: "'Inter', sans-serif" } : { fontFamily: "'Inter', sans-serif" }}
+            style={activeTab === tab.value ? { backgroundColor: '#C8192A', fontFamily: "'Inter', sans-serif" } : { fontFamily: "'Inter', sans-serif" }}
           >
             {tab.label}
           </button>
@@ -112,7 +112,7 @@ export default function NewsGrid({ articles, initialLean = 'all' }: NewsGridProp
           <button
             onClick={() => setPage((p) => p + 1)}
             className="text-white text-[11px] font-bold px-8 py-3 uppercase tracking-[0.15em] transition-colors duration-200 hover:opacity-90"
-            style={{ backgroundColor: '#C8860A', fontFamily: "'Inter', sans-serif" }}
+            style={{ backgroundColor: '#C8192A', fontFamily: "'Inter', sans-serif" }}
           >
             Load More
           </button>
